@@ -1,0 +1,4 @@
++fps_max 279 +miles_language english +building_cubemaps 1 +cl_is_softened_locale 1 -novid +cl_showpos 1 -no_render_on_input_thread +lobby_max_fps 0 +mat_letterbox_aspect_min 1.0
+
+120 FOV:
++cl_fovScale 1.7
